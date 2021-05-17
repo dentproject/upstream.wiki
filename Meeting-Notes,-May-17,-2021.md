@@ -63,7 +63,7 @@ Sending out v2 patchset this week.
 
 Targeting 5.14 Linux kernel release for the above efforts.
 
-Taras suggested that we provide demonstration to TSC and discuss in more details the benefits of such approach.
+Taras suggested that we provide demonstration to TSC and discuss in more detail the benefits of such approach.
 
 #### AS5114-48X
 
