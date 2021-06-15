@@ -3,8 +3,6 @@ DENT Upstream Working Group
 
 ### Attendees
 
-### Attendees
-
  - [x] Luka Perkov (Sartura; principal)
  - [x] Robert Marko (Sartura; kernel devel)
  - [x] Jakov Petrina (Sartura; build system)
