@@ -6,6 +6,7 @@ Official DENT upstream projects
 #### Status
 
 * Awaiting to execute contract between the LF and the Vendor
+* Target completion date by December 31, 2022 
 
 #### Parties
 
