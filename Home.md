@@ -12,7 +12,9 @@ Upstream Working Group (UWG) coordination meetings are held every other Monday a
 
 The official calendar available to all members of the mailing list may be found [here](https://lists.dent.dev/g/upstream-wg/calendar).
 
-In case you have not joined the official mailing list yet, consider subscribing [here](https://lists.dent.dev/g/upstream-wg). Note that an active Linux Foundation account is required.<br />
+In case you have not joined the official mailing list yet, consider subscribing [here](https://lists.dent.dev/g/upstream-wg).
+
+Note that for the above an active Linux Foundation account is required.
 
 ### Meeting notes archive
 
