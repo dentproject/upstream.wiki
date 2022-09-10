@@ -5,7 +5,7 @@ Official DENT upstream projects
 
 #### Status
 
-* Miquel Raynal to start the effort after August 18, 2022
+* Miquel Raynal to started the effort on August 18, 2022
 * Target completion date by December 31, 2022 
 
 #### Parties
