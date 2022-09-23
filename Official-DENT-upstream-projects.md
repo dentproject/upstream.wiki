@@ -6,6 +6,7 @@ Official DENT upstream projects
 #### Status
 
 * Miquel Raynal started the effort on August 18, 2022
+* Updated status on September 23, 2022
 * Target completion date by December 31, 2022 
 
 #### Parties
@@ -34,3 +35,14 @@ From the projects' perspective, the benefits of getting the code accepted in the
 * Making the code widely available: once in the official Linux kernel, all Linux distributions or embedded build systems will automatically benefit from the support for ONIE nvmem.
 * Encouraging other contributors to further improve the proposed implementation.
 * Promoting The DENT project as an active member of the Linux kernel ecosystem.
+
+#### Status update - September 23, 2022
+
+* Hardware setup is done by Bootlin, comparing the stock image with custom changes can be done efficiently on the Replica switch (tn48m).
+* The Bootlin team is confident with the approach to take, there is indeed an ongoing series which brings support for NVMEM layouts, the NVMEM maintainer agreed that this approach would fit very well the purpose of the ONIE tlv table. Link to the series written by Michael Walle: https://lore.kernel.org/linux-arm-kernel/20220901221857.2600340-1-michael@walle.cc/
+* Several topics regarding this implementation are being discussed on the mailing list, but nothing blocking so far.
+* There is a working software prototype working on top of the previously mentioned series. This is still WIP, the CRC feature is not yet working and the overall code needs to be cleaned up for upstream submission.
+* Aside of this proof of concept, the Marvell Ethernet driver has been updated to make use of the NVMEM cells exposed by the new driver and show the usefulness of this feature.
+* Possible blocking points:
+  * The bindings (how the layout is described and pointed at) require extra changes in an external project. The binding maintainers agreed with the change already, but this may delay a bit the overall acceptance of Michael's series which is a prerequisite for the ONIE tlv parser to be merged.
+  * Michael's series is seen as a good step forward but it took him 2 years to settle the frame. The NVMEM maintainer said he was happy with the current version. Bootlin will try to help speeding up the process.
