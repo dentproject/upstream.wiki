@@ -6,7 +6,7 @@ Official DENT upstream projects
 #### Status
 
 * Miquel Raynal started the effort on August 18, 2022
-* Updated status on September 23, 2022
+* Updated status on November 2, 2022
 * Target completion date by December 31, 2022 
 
 #### Parties
@@ -46,3 +46,10 @@ From the projects' perspective, the benefits of getting the code accepted in the
 * Possible blocking points:
   * The bindings (how the layout is described and pointed at) require extra changes in an external project. The binding maintainers agreed with the change already, but this may delay a bit the overall acceptance of Michael's series which is a prerequisite for the ONIE tlv parser to be merged.
   * Michael's series is seen as a good step forward but it took him 2 years to settle the frame. The NVMEM maintainer said he was happy with the current version. Bootlin will try to help speeding up the process.
+
+#### Status update - November 2, 2022
+
+* Bootlin first submission upstream:
+  https://lore.kernel.org/netdev/20221028092337.822840-4-miquel.raynal@bootlin.com/T/
+* Feedback received mainly about the bindings, more work is needed on
+  this side.
