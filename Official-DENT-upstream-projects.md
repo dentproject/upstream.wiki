@@ -53,3 +53,19 @@ From the projects' perspective, the benefits of getting the code accepted in the
   https://lore.kernel.org/netdev/20221028092337.822840-4-miquel.raynal@bootlin.com/T/
 * Feedback received mainly about the bindings, more work is needed on
   this side.
+
+#### Status update - November 7, 2022
+
+* Bootlin has made changes in the way NVMEM layouts can be described.
+* New proposal with all the binding changes involved (including
+  Michael Walle's changes adapted to fit the new description):
+  https://lore.kernel.org/linux-arm-kernel/20221104163833.1289857-1-miquel.raynal@bootlin.com/T/#m79ffb4728bab07552844cdca6e50aa0afeedb800
+
+#### Status update - November 21, 2022
+
+* NVMEM-layout bindings accepted and merged
+* Core nvmem series updated to fit the new bindings and sent upstream:
+  (co-developed by Michael Walle and Bootlin)
+  https://lore.kernel.org/linux-arm-kernel/20221118185118.1190044-1-michael@walle.cc/T/#mdf036567a48cbee12b51d7bc147a601997f3b607
+* Prestera bindings and driver update ongoing:
+  https://lore.kernel.org/linux-kernel/20221117215557.1277033-1-miquel.raynal@bootlin.com/T/#m380ba0219d05f22a826e9dcefb9d7ae07d7b1f6b
