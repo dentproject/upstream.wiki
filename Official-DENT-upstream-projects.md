@@ -69,3 +69,10 @@ From the projects' perspective, the benefits of getting the code accepted in the
   https://lore.kernel.org/linux-arm-kernel/20221118185118.1190044-1-michael@walle.cc/T/#mdf036567a48cbee12b51d7bc147a601997f3b607
 * Prestera bindings and driver update ongoing:
   https://lore.kernel.org/linux-kernel/20221117215557.1277033-1-miquel.raynal@bootlin.com/T/#m380ba0219d05f22a826e9dcefb9d7ae07d7b1f6b
+
+#### Status update - December 5, 2022
+
+* The Prestera and MVPP2 changes to use the ONIE table have been merged: https://lore.kernel.org/lkml/166971661643.29836.9423706129492957108.git-patchwork-notify@kernel.org/
+
+* The nvmem series has received a new minor comment which Michael Walle will fix: https://lore.kernel.org/lkml/202212030011.DQpDmsBb-lkp@intel.com/
+
