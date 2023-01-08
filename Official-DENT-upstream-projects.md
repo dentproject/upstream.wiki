@@ -1,7 +1,7 @@
 Official DENT upstream projects
 ===
 
-## Linux kernel ONIE nvmem driver
+## Linux kernel ONIE nvmem driver (completed)
 
 #### Status
 
@@ -74,4 +74,8 @@ From the projects' perspective, the benefits of getting the code accepted in the
 * The Prestera and MVPP2 changes to use the ONIE table have been merged: https://lore.kernel.org/lkml/166971661643.29836.9423706129492957108.git-patchwork-notify@kernel.org/
 
 * The nvmem series has received a new minor comment which Michael Walle will fix: https://lore.kernel.org/lkml/202212030011.DQpDmsBb-lkp@intel.com/
+
+#### Status update - January 8, 2023
+
+* The effort has been completed and expected to land in Linux kernel 6.3, more information is available here: https://lists.dent.dev/g/upstream-wg/message/19
 
