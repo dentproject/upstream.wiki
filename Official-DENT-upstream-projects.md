@@ -1,7 +1,7 @@
 Official DENT upstream projects
 ===
 
-## Linux kernel ONIE nvmem driver (completed)
+## Linux kernel ONIE nvmem driver (completed & back in progress)
 
 #### Status
 
@@ -79,3 +79,10 @@ From the projects' perspective, the benefits of getting the code accepted in the
 
 * The effort has been completed and expected to land in Linux kernel 6.3, more information is available here: https://lists.dent.dev/g/upstream-wg/message/19
 
+#### Status update - March 6, 2023
+
+* GKH has nacked the series because the layouts cannot be compiled as modules
+* Bootlin has made changes on top of Michael Walle's series to make this possible:
+  https://lore.kernel.org/linux-kernel/20230301152239.531194-2-miquel.raynal@bootlin.com/T/#mc0d2d3118656ce98195f6adfd0a3657e53bca006
+* Greg as acknowledged the changes
+* Rob has requested changes
