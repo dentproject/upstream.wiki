@@ -86,3 +86,10 @@ From the projects' perspective, the benefits of getting the code accepted in the
   https://lore.kernel.org/linux-kernel/20230301152239.531194-2-miquel.raynal@bootlin.com/T/#mc0d2d3118656ce98195f6adfd0a3657e53bca006
 * Greg as acknowledged the changes
 * Rob has requested changes
+
+#### Status update - March 13, 2023
+
+* First submission of the layouts series from Bootlin (taking over Michael Walle's patches):
+  https://lore.kernel.org/linux-kernel/20230301152239.531194-2-miquel.raynal@bootlin.com/T/#mc0d2d3118656ce98195f6adfd0a3657e53bca006
+* Second submission of the layouts series from Bootlin with additional changes:
+  https://lore.kernel.org/linux-kernel/20230307165359.225361-1-miquel.raynal@bootlin.com/T/#mbae2198fe506f9e5d95809f90ada695bc69f3ce8
