@@ -8,6 +8,7 @@ Official DENT upstream projects
 * Luka Perkov (PM)
 * Taskin Ucpinar (DENT TSC Chair)
 * Thomas Petazzoni (Vendor)
+* Kory Maincent (Vendor)
 * Sridhar Rao (LF)
 
 #### Goals
