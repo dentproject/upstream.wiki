@@ -1,6 +1,30 @@
 Official DENT upstream projects
 ===
 
+## Linux kernel PoE support (in-progress)
+
+#### Parties
+
+* Luka Perkov (PM)
+* Taskin Ucpinar (DENT TSC Chair)
+* Thomas Petazzoni (Vendor)
+* Sridhar Rao (LF)
+
+#### Goals
+
+The DENT project is an open source network operating system utilizing the Linux Kernel, Switchdev, and other Linux based projects, hosted under the Linux Foundation.
+
+Many network switches provide support for Power over Ethernet, conforming with one or several of IEEE 802.3af, IEEE 802.3at or IEEE 802.3bt. The switch acts as the PSE (power sourcing equiment), which is capable of delivering power to PDs (powered device) directly using the Ethernet cable.
+
+From a hardware perspective on the switch side, Power over Ethernet support typically requires:
+
+* A PoE controller IC, such as the Microchip PD69200. This chip is on one side connected to the main processor over I2C or UART for control, and on the other side using another serial bus (such as SPI) to one or several PoE managers.
+* One or several PoE manager ICs, such as the Microchip PD69208T4, PD69204T4, or PD69208M, which are responsible for injecting power into the Ethernet wire based on the configuration provided by the PoE controller.
+
+As of today, the official Linux kernel does not provide any solution to support Power over Ethernet: there is no kernel subsystem nor any user-space API defined. Due to this, vendors of network equipment implementing PoE implement vendor-specific solutions, which are costly to implement and maintain, and cause fragmentation in the industry as each network product comes with its own custom solution.
+
+To address the industry challenge of supporting PoE in Linux, the DENT Upstream Working Group has proposed to fund the PoE implementation and here the project will be tracked.
+
 ## Linux kernel ONIE nvmem driver (completed)
 
 #### Status
