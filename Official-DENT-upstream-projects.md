@@ -1,7 +1,7 @@
 Official DENT upstream projects
 ===
 
-## Linux kernel ONIE nvmem driver (completed & back in progress)
+## Linux kernel ONIE nvmem driver (completed)
 
 #### Status
 
@@ -93,3 +93,7 @@ From the projects' perspective, the benefits of getting the code accepted in the
   https://lore.kernel.org/linux-kernel/20230301152239.531194-2-miquel.raynal@bootlin.com/T/#mc0d2d3118656ce98195f6adfd0a3657e53bca006
 * Second submission of the layouts series from Bootlin with additional changes:
   https://lore.kernel.org/linux-kernel/20230307165359.225361-1-miquel.raynal@bootlin.com/T/#mbae2198fe506f9e5d95809f90ada695bc69f3ce8
+
+#### Status update - April 27, 2023
+
+* The final series was sent to Linus to include and shall land in 6.4 kernel release https://lore.kernel.org/lkml/ZEqE4wCJDnMJbJRU@kroah.com/
