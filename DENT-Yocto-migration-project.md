@@ -86,4 +86,8 @@ WP 2 Implementation of a DentOS Yocto layer
 
 #### Status update 2024-06-19
 
-*
+* Hardware setup on Sartura side, prepared local test bed with Delta TN4810M-DN device and a remote one with the Delta TN48M device
+* Created an initial meta BSP layer as a Git repository using default OE-Core / Yocto scaffolding
+* Added initial platform definitions for the Delta device
+* Successful compilation and boot of the generic "Linux Yocto" kernel image on the device
+* Currently working on porting the DENT project Linux kernel fork repository as OE-Core / Yocto build recipes
