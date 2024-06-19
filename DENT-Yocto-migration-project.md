@@ -1,0 +1,92 @@
+DENT Yocto migration project
+===
+
+## Scope
+
+The statement of work (SoW) is defined on the TSC mailing list:
+
+* https://lists.dent.dev/g/tsc/topic/104372504
+
+
+## Parties
+
+* Taskin Ucpinar (DENT TSC Chair)
+* Sridhar Rao (LF)
+* Damir Samardzic (Project coordinator)
+
+
+## Project timeline
+
+Project start date: May 22, 2024
+
+Estimated project timeline:
+
+<table>
+<tr>
+<th align="left">Work package</th>
+<th align="left">End date</th>
+</tr>
+<tr>
+<td>
+
+WP 1 Implementation of a BSP Yocto layer
+</td>
+<td>
+
+**2024-10-10**
+</td>
+</tr>
+<tr>
+<td>
+
+* WP 1.1 Initial BSP layer for one platform
+</td>
+<td>2024-06-27</td>
+</tr>
+<tr>
+<td>
+
+* WP 1.2 Import of platforms from SONiC and ONL
+</td>
+<td>2024-09-12</td>
+</tr>
+<tr>
+<td>
+
+* WP 1.3 Initial ONIE NOS installer
+</td>
+<td>2024-10-10</td>
+</tr>
+<tr>
+<td>
+
+WP 2 Implementation of a DentOS Yocto layer
+</td>
+<td>
+
+**2024-11-21**
+</td>
+</tr>
+<tr>
+<td>
+
+* WP 2.1 Adding support for an out-of-tree Marvell Prestera driver
+</td>
+<td>2024-11-21</td>
+</tr>
+<tr>
+<td>
+
+* WP 2.2 Building a prototype of a DentOS Yocto layer
+</td>
+<td>2024-11-21</td>
+</tr>
+</table>
+
+
+
+## Status
+
+#### Status update 2024-06-19
+
+*
