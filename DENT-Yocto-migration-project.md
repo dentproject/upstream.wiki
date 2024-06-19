@@ -1,6 +1,3 @@
-DENT Yocto migration project
-===
-
 ## Scope
 
 The statement of work (SoW) is defined on the TSC mailing list:
