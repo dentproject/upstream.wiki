@@ -84,6 +84,13 @@ WP 2 Implementation of a DentOS Yocto layer
 
 ## Status
 
+#### Status update 2024-06-26
+
+* Ported the DENT project Linux kernel fork repository as OE-Core / Yocto build recipes
+* Split TN48M machine definitions from the unified machine definitions for all ARM64 devices
+* Added initramfs generation based on `core-image-tiny-initramfs` and tested boot on device
+* Cleaning up repository and preparing for release on 2024-06-27
+
 #### Status update 2024-06-19
 
 * Hardware setup on Sartura side, prepared local test bed with Delta TN4810M-DN device and a remote one with the Delta TN48M device
@@ -91,10 +98,3 @@ WP 2 Implementation of a DentOS Yocto layer
 * Added initial platform definitions for the Delta device
 * Successful compilation and boot of the generic "Linux Yocto" kernel image on the device
 * Currently working on porting the DENT project Linux kernel fork repository as OE-Core / Yocto build recipes
-
-#### Status update 2024-06-26
-
-* Ported the DENT project Linux kernel fork repository as OE-Core / Yocto build recipes
-* Split TN48M machine definitions from the unified machine definitions for all ARM64 devices
-* Added initramfs generation based on `core-image-tiny-initramfs` and tested boot on device
-* Cleaning up repository and preparing for release on 2024-06-27
