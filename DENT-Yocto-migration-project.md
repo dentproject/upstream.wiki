@@ -84,6 +84,11 @@ WP 2 Implementation of a DentOS Yocto layer
 
 ## Status
 
+#### Status update 2024-07-03
+* Completed WP 1.1 and waiting for feedback
+* Started initial research on WP 1.2
+* Investigating SONiC repositories e.g. `sonic-buildimage` and `sonic-linux-kernel`
+
 #### Status update 2024-06-26
 
 * Ported the DENT project Linux kernel fork repository as OE-Core / Yocto build recipes
