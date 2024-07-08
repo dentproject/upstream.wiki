@@ -26,6 +26,119 @@ As of today, the official Linux kernel does not provide any solution to support 
 
 To address the industry challenge of supporting PoE in Linux, the DENT Upstream Working Group has proposed to fund the PoE implementation and here the project will be tracked.
 
+#### Milestone 1: minimal PoE support
+
+ * Features
+    * A minimal generic PoE subsystem in the Linux kernel, exposing a simple netlink based user-space interface that allows to enable/disable PoE on PSE ports, to read the status of PSE ports, and to read the hardware/software version from the PSE controller
+   * A corresponding minimal PD69200 driver implementing the hardware-specific parts needed to offer the minimal features described in the above item.
+   * A minimal driver for the TI TPS23811 PoE controller
+   * Changes to ethtool to be able to enable/disable PoE, read the status of PSE ports, and read the hardware/software version from the PSE controller.
+   * Documentation of the netlink interface, in the appropriate format/location ex- pected by the Linux kernel community.
+
+ * Status
+   * Kernel side: **completed**, is in linux master, will be in Linux 6.10
+   * User-space side: **completed**, is in `ethtool` 6.9
+
+ * Patch series iterations
+   * [Version 1](https://lore.kernel.org/all/20231116-feature_poe-v1-0-be48044bf249@bootlin.com), November 16, 2023
+   * [Version 2](https://lore.kernel.org/all/20231201-feature_poe-v2-0-56d8cac607fa@bootlin.com), December 1, 2023
+   * [Version 3](https://lore.kernel.org/all/20240208-feature_poe-v3-0-531d2674469e@bootlin.com), February 8, 2024
+   * [Version 4](https://lore.kernel.org/all/20240215-feature_poe-v4-0-35bb4c23266c@bootlin.com), February 15, 2024
+   * [Version 5](https://lore.kernel.org/all/20240227-feature_poe-v5-0-28f0aa48246d@bootlin.com), February 27, 2024
+   * [Version 6](https://lore.kernel.org/all/20240326-feature_poe-v6-0-c1011b6ea1cb@bootlin.com), March 26, 2024
+   * [Version 7](https://lore.kernel.org/all/20240409-feature_poe-v7-0-11e38efd4dee@bootlin.com), April 9, 2024
+   * [Version 8](https://lore.kernel.org/all/20240414-feature_poe-v8-0-e4bf1e860da5@bootlin.com), April 14, 2024
+   * [Version 9](https://lore.kernel.org/all/20240417-feature_poe-v9-0-242293fd1900@bootlin.com), April 17, 2024, **merged**
+
+ * Kernel commits
+    * [regulator: core: Propagate the regulator state in case of exclusive get](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=e4ead3cdfd798092288f3a06b405cf98ded6fa10)
+    * [MAINTAINERS: net: Add Oleksij to pse-pd maintainers](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=57f73805b99d3b454be87d405cc473b8feb84a1a)
+    * [of: property: Add fw_devlink support for pse parent](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=93c0d8c0ac309cc927c0b5e9a52af4c954d66da5)
+    * [net: pse-pd: Rectify and adapt the naming of admin_cotrol member of struct pse_control_config](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=b010bf72da5ada39f4e722fa28d4275df8673229)
+    * [ethtool: Expand Ethernet Power Equipment with c33 (PoE) alongside PoDL](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=b58be8db6327b21e0c7fbee559b8eb47f5110efe)
+    * [net: pse-pd: Introduce PSE types enumeration](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=47e0dd53c5eb9dab66689592523f31ea39fc32fa)
+    * [net: ethtool: pse-pd: Expand pse commands with the PSE PoE interface](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4d18e3ddf427d93a2895a1c9d61477e1f1726cad)
+    * [netlink: specs: Modify pse attribute prefix](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=57b30d2a5475eb837fe1124f15f93a2a230c7bf3)
+    * [netlink: specs: Expand the pse netlink command with PoE interface](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f8586411e40ea8152c7a030e4f1d9bd9005e2628)
+    * [MAINTAINERS: Add myself to pse networking maintainer](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=edd79f084ad40991c28341ae07c9f429fac799aa)
+    * [net: pse-pd: Add support for PSE PIs](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9be9567a7c59b7314ea776f56945fe3fc28efe99)
+    * [dt-bindings: net: pse-pd: Add another way of describing several PSE PIs](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=b17181a88fb90d7eab51ab7576e8985cc2a8d1bc)
+    * [net: pse-pd: Add support for setup_pi_matrix callback](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=29e28d1d7a16a3f6dba55c1df5cc6e0f9edf3017)
+    * [net: pse-pd: Use regulator framework within PSE framework](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=d83e13761d5b0568376963729abcccf6de5a43ba)
+    * [dt-bindings: net: pse-pd: Add bindings for PD692x0 PSE controller](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9c1de033afad216d02fb4efec22d40dd000e72c2)
+    * [net: pse-pd: Add PD692x0 PSE controller driver](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9a993845189004a923b78d0df643e47970147337)
+    * [dt-bindings: net: pse-pd: Add bindings for TPS23881 PSE controller](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f562202fedadacdd39f954a371259c2d820aa9b4)
+    * [net: pse-pd: Add TI TPS23881 PSE controller driver](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=20e6d190ffe1c8922500d7a4b21bb7fbc703d712)
+    * [net: pse-pd: pse_core: Add missing kdoc return description](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=fb1676ed71144d09afabcfe8925736d32bb02cb0)
+    * [net: pse-pd: pse_core: Fix pse regulator type](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=326f442784c27da7ea91907d668bb192f1650f71)
+    * [net: pse-pd: Kconfig: Add missing Regulator API dependency](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2fa809b90617817fec2802c7cfaeb2c66fd04c2b)
+    * [net: pse-pd: Use EOPNOTSUPP error code instead of ENOTSUPP](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=144ba8580bcb82b2686c3d1a043299d844b9a682)
+    * [net: pse-pd: Kconfig: Fix missing firmware loader config select](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=7eadf50095bc35c0e17e66cab617a934888edc20)
+    * [netlink: specs: Fix pse-set command attributes](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=42354e3c3150cf886457f3354af0acefc56b53a2)
+
+
+ * `ethtool` commits
+   * [ethtool: pse-pd: Add support for Power over Ethernet (clause 33)](https://git.kernel.org/pub/scm/network/ethtool/ethtool.git/commit/?id=b2346ce2616aa4144dafca0847d39d861463d4ea)
+
+#### Milestone 2: improved power capabilities
+
+ * Features
+   * PSE ports can be configured to set the power limit
+   * PoE power limit can be read from PSE ports
+   * PoE current power/voltage can be read from PSE ports
+   * PoE class can be read from PSE ports
+   * PoE fail or off reason can be read from PSE ports.
+
+ * Status
+   * Kernel side: **completed**, is in linux-next, will be in Linux 6.11
+   * User-space side: **in progress**
+
+ * Patch series iterations
+   * [Version 1](https://lore.kernel.org/all/20240529-feature_poe_power_cap-v1-0-0c4b1d5953b8@bootlin.com), May 29, 2024
+   * [Version 2](https://lore.kernel.org/all/20240607-feature_poe_power_cap-v2-0-c03c2deb83ab@bootlin.com), Jun 7, 2024
+   * [Version 3](https://lore.kernel.org/all/20240614-feature_poe_power_cap-v3-0-a26784e78311@bootlin.com), Jun 14, 2024
+   * [Version 4](https://lore.kernel.org/all/20240625-feature_poe_power_cap-v4-0-b0813aad57d5@bootlin.com), Jun 25, 2024
+   * [Version 5](https://lore.kernel.org/all/20240628-feature_poe_power_cap-v5-0-5e1375d3817a@bootlin.com), Jun 28, 2024
+   * [Version 6](https://lore.kernel.org/all/20240704-feature_poe_power_cap-v6-0-320003204264@bootlin.com), July 4, 2024, **merged**
+
+ * Kernel commits
+   * [net: ethtool: pse-pd: Expand C33 PSE status with class, power and extended state](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=e46296002113b4556baffd5dc68c4f9e22dae13a)
+   * [netlink: specs: Expand the PSE netlink command with C33 new features](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=c8149739af864227485abe4f79184c25a601211f)
+   * [net: pse-pd: pd692x0: Expand ethtool status message](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=ae37dc574259f2750e9e2666591b752678fcd7cc)
+   * [net: pse-pd: Add new power limit get and set c33 features](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=4a83abcef5f4f36be4e04ba18edd64226f6f4a19)
+   * [net: ethtool: Add new power limit get and set features](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=30d7b6727724ce3729f2cb5b8be985d2d1931d2b)
+   * [netlink: specs: Expand the PSE netlink command with C33 pw-limit attributes](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=dac3de193095a0cb579e5d31c237e3e447e4a9b6)
+   * [net: pse-pd: pd692x0: Enhance with new current limit and voltage read callbacks](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=a87e699c9d3315f2253626c8c66e75dec1e551b7)
+
+#### Milestone 3: port priority
+
+ * Features
+   * PSE ports can be configured to set the priority
+   * PoE priority can be read from the PoE controller
+
+ * Status
+   * Kernel side: not started
+   * User-space side: not started
+
+#### Milestone 4: PD69200 persistent configuration
+
+ * Features
+   * Supporting the functionality of storing a persistent configuration in the PD69200 controller. Indeed it has a command Save
+System Settings, and another Restore Factory Default that respectively allow to save
+the current settings of the controller into a non-volatile memory so that they are
+reapplied automatically after a reset, and allow to erase those custom setting
+
+ * Status
+   * Kernel side: not started
+   * User-space side: not started
+
+#### Milestone 5: Integration in DENT
+
+ * Features
+   * Extend poed to support using the kernel-based PoE support
+
+ * Status: initial investigation on-going
+
 ## Linux kernel ONIE nvmem driver (completed)
 
 #### Status
