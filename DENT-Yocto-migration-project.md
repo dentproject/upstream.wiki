@@ -84,6 +84,10 @@ WP 2 Implementation of a DentOS Yocto layer
 
 ## Status
 
+#### Status update 2024-07-10
+* Opened [PR for WP1.1 on `meta-switchbsp`](https://github.com/dentproject/meta-switchbsp/pull/1) and awaiting feedback
+* Investigating SONiC repositories e.g. `sonic-buildimage` and `sonic-linux-kernel`
+
 #### Status update 2024-07-03
 * Completed WP 1.1 and waiting for feedback
 * Started initial research on WP 1.2
