@@ -84,6 +84,10 @@ WP 2 Implementation of a DentOS Yocto layer
 
 ## Status
 
+#### Status update 2024-08-07
+* Investigating additional documentation e.g. `s3ip_sysfs_hld.md`,  `baseline-network-linux-hld.md`, and `brcm_pdk_pddf.md`
+* Initial design of a platforms migration script
+
 #### Status update 2024-07-24
 * Pushed updates based on feedback for WP1.1 on `meta-switchbsp`
 * Investigating SONiC repositories e.g. `sonic-buildimage` and `sonic-linux-kernel`
