@@ -84,6 +84,19 @@ WP 2 Implementation of a DentOS Yocto layer
 
 ## Status
 
+#### Status update 2024-09-04
+* Working on platform import script at `meta-switchbsp/scripts/import-platforms`
+* Preparing import of `sonic-net/sonic-linux-kernel` to handle SONiC case
+* Working on SONiC platforms import path, finding the best way to map individual instances:
+  * as single machines in Yocto
+  ```
+  meta-switchbsp/conf/machine/arm64-marvell_db98cx8580_16cd-r0.conf
+  ```
+  * or to combine multiple into a single generic machine type
+  ```
+  meta-switchbsp/conf/machine/arm64-marvell.conf
+  ```
+
 #### Status update 2024-08-07
 * Investigating additional documentation e.g. `s3ip_sysfs_hld.md`,  `baseline-network-linux-hld.md`, and `brcm_pdk_pddf.md`
 * Initial design of a platforms migration script
