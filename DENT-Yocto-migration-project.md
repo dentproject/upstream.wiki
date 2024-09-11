@@ -84,6 +84,18 @@ WP 2 Implementation of a DentOS Yocto layer
 
 ## Status
 
+### Status update 2024-09-11
+* Decided against porting `sonic-net/sonic-linux-kernel`, customized Yocto kernel will be used
+* Implemented SONiC import in `meta-switchbsp/scripts/import-platforms`
+  * Generic BSP definitions, added `switch-kmeta` extension
+  * Support for `x86_64-accton_as4630_54pe-r0` and `arm64-marvell_rd98DX35xx-r0`
+* Working on DENT platform (ONL) import for `meta-switchbsp/scripts/import-platforms`
+  * `arm64-delta-tn4810m-r0`
+  * `arm64-delta-tn48m-r0`
+  * `arm64-accton-as4224-52p-r0`
+  * `arm64-accton-as5114-48x-r0`
+  * `arm64-accton-as4564-26p-r0`
+
 #### Status update 2024-09-04
 * Working on platform import script at `meta-switchbsp/scripts/import-platforms`
 * Preparing import of `sonic-net/sonic-linux-kernel` to handle SONiC case
