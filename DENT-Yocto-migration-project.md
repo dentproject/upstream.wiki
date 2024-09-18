@@ -84,6 +84,11 @@ WP 2 Implementation of a DentOS Yocto layer
 
 ## Status
 
+
+### Status update 2024-09-18
+* Opened [PR for WP 1.2 on `meta-switchbsp`](https://github.com/dentproject/meta-switchbsp/pull/2) and awaiting feedback
+* Initial research for WP 1.3 Initial ONIE NOS installer
+
 ### Status update 2024-09-11
 * Decided against porting `sonic-net/sonic-linux-kernel`, customized Yocto kernel will be used
 * Implemented SONiC import in `meta-switchbsp/scripts/import-platforms`
@@ -119,12 +124,12 @@ WP 2 Implementation of a DentOS Yocto layer
 * Initial design of a platforms migration script
 
 #### Status update 2024-07-17
-* Follow up on PR for WP1.1 on `meta-switchbsp` regarding Freescale boards
+* Follow up on PR for WP 1.1 on `meta-switchbsp` regarding Freescale boards
 * Investigating SONiC repositories e.g. `sonic-buildimage` and `sonic-linux-kernel`
 * Initial design of a platforms migration script
 
 #### Status update 2024-07-10
-* Opened [PR for WP1.1 on `meta-switchbsp`](https://github.com/dentproject/meta-switchbsp/pull/1) and awaiting feedback
+* Opened [PR for WP 1.1 on `meta-switchbsp`](https://github.com/dentproject/meta-switchbsp/pull/1) and awaiting feedback
 * Investigating SONiC repositories e.g. `sonic-buildimage` and `sonic-linux-kernel`
 
 #### Status update 2024-07-03
