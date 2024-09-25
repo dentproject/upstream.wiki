@@ -91,9 +91,9 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
 
  * Status
    * Kernel side: **completed**, is in linux-next, will be in Linux 6.11
-   * User-space side: **in progress**
+   * User-space side: **v1 submitted** to the ethtool project on Sep 12, 2024
 
- * Patch series iterations
+ * Patch series iterations for the kernel side
    * [Version 1](https://lore.kernel.org/all/20240529-feature_poe_power_cap-v1-0-0c4b1d5953b8@bootlin.com), May 29, 2024
    * [Version 2](https://lore.kernel.org/all/20240607-feature_poe_power_cap-v2-0-c03c2deb83ab@bootlin.com), Jun 7, 2024
    * [Version 3](https://lore.kernel.org/all/20240614-feature_poe_power_cap-v3-0-a26784e78311@bootlin.com), Jun 14, 2024
@@ -110,6 +110,9 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
    * [netlink: specs: Expand the PSE netlink command with C33 pw-limit attributes](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=dac3de193095a0cb579e5d31c237e3e447e4a9b6)
    * [net: pse-pd: pd692x0: Enhance with new current limit and voltage read callbacks](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=a87e699c9d3315f2253626c8c66e75dec1e551b7)
 
+ * Patch series iterations for the user-space ethtool side
+   * [Add support for new features in C33 PSE](https://lore.kernel.org/all/20240912-feature_poe_power_cap-v1-0-499e3dd996d7@bootlin.com)
+
 #### Milestone 3: port priority
 
  * Features
@@ -117,7 +120,7 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
    * PoE priority can be read from the PoE controller
 
  * Status
-   * Kernel side: not started
+   * Kernel side: in progress as of September 2024
    * User-space side: not started
 
 #### Milestone 4: PD69200 persistent configuration
@@ -129,7 +132,7 @@ the current settings of the controller into a non-volatile memory so that they a
 reapplied automatically after a reset, and allow to erase those custom setting
 
  * Status
-   * Kernel side: not started
+   * Kernel side: in progress as of September 2024
    * User-space side: not started
 
 #### Milestone 5: Integration in DENT
