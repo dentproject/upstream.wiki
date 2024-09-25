@@ -111,7 +111,7 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
    * [net: pse-pd: pd692x0: Enhance with new current limit and voltage read callbacks](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=a87e699c9d3315f2253626c8c66e75dec1e551b7)
 
  * Patch series iterations for the user-space ethtool side
-   * [Add support for new features in C33 PSE](https://lore.kernel.org/all/20240912-feature_poe_power_cap-v1-0-499e3dd996d7@bootlin.com)
+   * [Version 1](https://lore.kernel.org/all/20240912-feature_poe_power_cap-v1-0-499e3dd996d7@bootlin.com), Sep 12, 2024
 
 #### Milestone 3: port priority
 
