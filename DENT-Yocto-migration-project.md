@@ -85,6 +85,10 @@ WP 2 Implementation of a DentOS Yocto layer
 ## Status
 
 
+### Status update 2024-09-25
+* Initial research for WP 1.3 Initial ONIE NOS installer
+* Porting https://github.com/opencomputeproject/onie/tree/master/demo/installer scripts
+
 ### Status update 2024-09-18
 * Opened [PR for WP 1.2 on `meta-switchbsp`](https://github.com/dentproject/meta-switchbsp/pull/2) and awaiting feedback
 * Initial research for WP 1.3 Initial ONIE NOS installer
