@@ -120,8 +120,11 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
    * PoE priority can be read from the PoE controller
 
  * Status
-   * Kernel side: in progress as of September 2024
+   * Kernel side: **v1 submitted** on Oct 2, 2024
    * User-space side: not started
+
+ * Patch series iterations for the kernel side
+   * [Version 1](https://lore.kernel.org/all/20241002-feature_poe_port_prio-v1-0-787054f74ed5@bootlin.com/), Oct 2, 2024
 
 #### Milestone 4: PD69200 persistent configuration
 
@@ -132,7 +135,7 @@ the current settings of the controller into a non-volatile memory so that they a
 reapplied automatically after a reset, and allow to erase those custom setting
 
  * Status
-   * Kernel side: in progress as of September 2024
+   * Kernel side: in progress as of October 2024
    * User-space side: not started
 
 #### Milestone 5: Integration in DENT
