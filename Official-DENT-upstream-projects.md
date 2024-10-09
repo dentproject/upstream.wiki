@@ -90,8 +90,8 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
    * PoE fail or off reason can be read from PSE ports.
 
  * Status
-   * Kernel side: **completed**, is in linux-next, will be in Linux 6.11
-   * User-space side: **v1 submitted** to the ethtool project on Sep 12, 2024
+   * Kernel side: **completed**, is in Linux 6.11
+   * User-space side: **completed**, will be in upcoming ethtool 6.12
 
  * Patch series iterations for the kernel side
    * [Version 1](https://lore.kernel.org/all/20240529-feature_poe_power_cap-v1-0-0c4b1d5953b8@bootlin.com), May 29, 2024
@@ -112,6 +112,11 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
 
  * Patch series iterations for the user-space ethtool side
    * [Version 1](https://lore.kernel.org/all/20240912-feature_poe_power_cap-v1-0-499e3dd996d7@bootlin.com), Sep 12, 2024
+   * [Version 2](https://lore.kernel.org/all/20241007-feature_poe_power_cap-v2-0-cbd1aa1064df@bootlin.com), Oct 7, 2024, **merged**
+
+ * ethtool commits
+   * [ethtool: pse-pd: Expand C33 PSE with several new features](https://git.kernel.org/pub/scm/network/ethtool/ethtool.git/commit/?id=2d451b165afa)
+   * [ethtool.8: Add documentation for new C33 PSE features](https://git.kernel.org/pub/scm/network/ethtool/ethtool.git/commit/?id=f64d352479fd)
 
 #### Milestone 3: port priority
 
