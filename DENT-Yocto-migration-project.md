@@ -7,7 +7,7 @@ The statement of work (SoW) is defined on the TSC mailing list:
 
 ## Parties
 
-* Taskin Ucpinar (DENT TSC Chair)
+* Sandeep Nagaraja (DENT TSC Chair)
 * Sridhar Rao (LF)
 * Damir Samardzic (Project coordinator)
 
@@ -84,6 +84,10 @@ WP 2 Implementation of a DentOS Yocto layer
 
 ## Status
 
+### Status update 2024-10-16
+* Resolved issue with SERIAL_CONSOLES not being defined for TN48M platform
+* Added custom BitBake image recipe `core-image-minimal-onie`
+* Opened [PR for WP 1.3 on `meta-switchbsp`](https://github.com/dentproject/meta-switchbsp/pull/3) and awaiting feedback
 
 ### Status update 2024-10-09
 * Porting https://github.com/opencomputeproject/onie/tree/master/demo/installer scripts
