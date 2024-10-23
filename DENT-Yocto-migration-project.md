@@ -84,6 +84,12 @@ WP 2 Implementation of a DentOS Yocto layer
 
 ## Status
 
+
+### Status update 2024-10-23
+* Awaiting feedback on opened PR for WP1.3 on `meta-switchbsp`
+* Researching WP 2.1 Adding support for an out-of-tree Marvell Prestera driver
+  * https://github.com/Marvell-switching/switchdev-prestera
+
 ### Status update 2024-10-16
 * Resolved issue with SERIAL_CONSOLES not being defined for TN48M platform
 * Added custom BitBake image recipe `core-image-minimal-onie`
