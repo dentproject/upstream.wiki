@@ -84,32 +84,37 @@ WP 2 Implementation of a DentOS Yocto layer
 
 ## Status
 
+#### Status update 2024-11-06
+* Working on WP 2.1 Adding support for an out-of-tree Marvell Prestera driver
+* Added new build recipe inheriting the `module.bbclass` with `kernel-module-` prefix by default
+* Researching WP 2.2 Building a prototype of a DentOS Yocto layer
+* From "Poky" to "DentOS", either as `meta-dent` or `meta-dentos` as base and dependent on `meta-switchbsp`
 
-### Status update 2024-10-23
+#### Status update 2024-10-23
 * Awaiting feedback on opened PR for WP1.3 on `meta-switchbsp`
 * Researching WP 2.1 Adding support for an out-of-tree Marvell Prestera driver
   * https://github.com/Marvell-switching/switchdev-prestera
 
-### Status update 2024-10-16
+#### Status update 2024-10-16
 * Resolved issue with SERIAL_CONSOLES not being defined for TN48M platform
 * Added custom BitBake image recipe `core-image-minimal-onie`
 * Opened [PR for WP 1.3 on `meta-switchbsp`](https://github.com/dentproject/meta-switchbsp/pull/3) and awaiting feedback
 
-### Status update 2024-10-09
+#### Status update 2024-10-09
 * Porting https://github.com/opencomputeproject/onie/tree/master/demo/installer scripts
 * Working on custom image BitBake recipe for generating compatible ONIE images
 * Preparing pull request for WP 1.3
 
-### Status update 2024-09-25
+#### Status update 2024-09-25
 * Initial research for WP 1.3 Initial ONIE NOS installer
 * Porting https://github.com/opencomputeproject/onie/tree/master/demo/installer scripts
 * Integrating self-extracting installer image target
 
-### Status update 2024-09-18
+#### Status update 2024-09-18
 * Opened [PR for WP 1.2 on `meta-switchbsp`](https://github.com/dentproject/meta-switchbsp/pull/2) and awaiting feedback
 * Initial research for WP 1.3 Initial ONIE NOS installer
 
-### Status update 2024-09-11
+#### Status update 2024-09-11
 * Decided against porting `sonic-net/sonic-linux-kernel`, customized Yocto kernel will be used
 * Implemented SONiC import in `meta-switchbsp/scripts/import-platforms`
   * Generic BSP definitions, added `switch-kmeta` extension
