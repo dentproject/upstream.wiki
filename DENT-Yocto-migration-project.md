@@ -84,6 +84,12 @@ WP 2 Implementation of a DentOS Yocto layer
 
 ## Status
 
+#### Status update 2024-11-13
+* Resolving compilation issues with the driver and the previously imported kernel
+* The driver based on v4.0.3 is needed for Linux v5.15
+* Setup `meta-dent` as base with dependency on `meta-switchbsp`
+* Adding new `core-image-minimal` example with Poky → DentOS  rename
+
 #### Status update 2024-11-06
 * Working on WP 2.1 Adding support for an out-of-tree Marvell Prestera driver
 * Added new build recipe inheriting the `module.bbclass` with `kernel-module-` prefix by default
