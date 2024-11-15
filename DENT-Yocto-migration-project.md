@@ -84,6 +84,11 @@ WP 2 Implementation of a DentOS Yocto layer
 
 ## Status
 
+#### Status update 2024-11-16
+* WP 2 pull requests created and awaiting feedback
+  * [PR for WP 2.1 on `meta-switchbsp`](https://github.com/dentproject/meta-switchbsp/pull/4)
+  * [PR for WP 2.2 on `meta-dentos`](https://github.com/dentproject/meta-dentos/pull/1)
+
 #### Status update 2024-11-13
 * Resolving compilation issues with the driver and the previously imported kernel
 * The driver based on v4.0.3 is needed for Linux v5.15
