@@ -132,7 +132,7 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
    * [Version 1](https://lore.kernel.org/all/20241002-feature_poe_port_prio-v1-0-787054f74ed5@bootlin.com/), Oct 2, 2024
    * [Version 2](https://lore.kernel.org/all/20241030-feature_poe_port_prio-v2-0-9559622ee47a@bootlin.com/), Oct 30, 2024
    * [Version 3](https://lore.kernel.org/netdev/20241121-feature_poe_port_prio-v3-0-83299fa6967c@bootlin.com/), Nov 21, 2024
-   * [Version 4](https://lore.kernel.org/netdev/20250103-feature_poe_port_prio-v4-0-dc91a3c0c187@bootlin.com/], Jan 3, 2025
+   * [Version 4](https://lore.kernel.org/netdev/20250103-feature_poe_port_prio-v4-0-dc91a3c0c187@bootlin.com/), Jan 3, 2025
    * This version 4 has gotten too large (27 patches), so the
      community asked to split into small series, which follow below
    * [Version 1: Arrange PSE core and update TPS23881 driver](https://lore.kernel.org/netdev/20250104-b4-feature_poe_arrange-v1-0-92f804bd74ed@bootlin.com/), Jan 4, 2025
