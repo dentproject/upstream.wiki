@@ -136,6 +136,10 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
    * This version 4 has gotten too large (27 patches), so the
      community asked to split into small series, which follow below
    * [Version 1: Arrange PSE core and update TPS23881 driver](https://lore.kernel.org/netdev/20250104-b4-feature_poe_arrange-v1-0-92f804bd74ed@bootlin.com/), Jan 4, 2025
+   * [Version 2: Arrange PSE core and update TPS23881 driver](https://lore.kernel.org/netdev/20250109-b4-feature_poe_arrange-v2-0-55ded947b510@bootlin.com/), Jan 9, 2025
+   * [Version 3: Arrange PSE core and update TPS23881 driver](https://lore.kernel.org/netdev/20250110-b4-feature_poe_arrange-v3-0-142279aedb94@bootlin.com/), Jan 10, 2025, **merged**
+   * [Version 1: Add support for power budget](https://lore.kernel.org/all/20250113-feature_regulator_pw_budget-v1-0-01e1d95c2015@bootlin.com/), Jan 13, 2025
+   * [Version 2: Add support for power budget](https://lore.kernel.org/all/20250115-feature_regulator_pw_budget-v2-0-0a44b949e6bc@bootlin.com/), Jan 15, 2025
 
 #### Milestone 4: PD69200 persistent configuration
 
