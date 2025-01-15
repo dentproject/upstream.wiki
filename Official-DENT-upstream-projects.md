@@ -125,7 +125,7 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
    * PoE priority can be read from the PoE controller
 
  * Status
-   * Kernel side: **v3 submitted** on Nov 21, 2024
+   * Kernel side: first half merged on Jan 14, 2025, second half in progress
    * User-space side: not started
 
  * Patch series iterations for the kernel side
