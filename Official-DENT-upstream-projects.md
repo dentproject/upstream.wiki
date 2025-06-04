@@ -149,6 +149,8 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
    * [Version 8: Add support for PSE budget evaluation strategy](https://lore.kernel.org/all/20250416-feature_poe_port_prio-v8-0-446c39dc3738@bootlin.com/), April 16, 2025
    * [Version 9: Add support for PSE budget evaluation strategy](https://lore.kernel.org/all/20250422-feature_poe_port_prio-v9-0-417fc007572d@bootlin.com), April 22, 2025
    * [Version 10: Add support for PSE budget evaluation strategy](https://lore.kernel.org/all/20250506-feature_poe_port_prio-v10-0-55679a4895f9@bootlin.com/), May 6, 2025
+   * [Version 11: Add support for PSE budget evaluation strategy](https://lore.kernel.org/netdev/20250520-feature_poe_port_prio-v11-0-bbaf447e1b28@bootlin.com/), May 20, 2025
+   * [Version 12: Add support for PSE budget evaluation strategy](https://lore.kernel.org/netdev/20250524-feature_poe_port_prio-v12-0-d65fd61df7a7@bootlin.com/), May 24, 2025
 
 #### Milestone 4: PD69200 persistent configuration
 
