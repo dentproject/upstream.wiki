@@ -156,6 +156,7 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
 
  * Patch series iterations on the `ethtool` side
    * [Version 1: Add support for PSE priority feature](https://lore.kernel.org/all/20250620-b4-feature_poe_pw_budget-v1-0-0bdb7d2b9c8f@bootlin.com/), June 20, 2025
+   * [Version 2: Add support for PSE priority feature and PSE event monitoring](https://lore.kernel.org/all/20250813-b4-feature_poe_pw_budget-v2-0-0bef6bfcc708@bootlin.com/), August 13, 2025
 
 #### Milestone 4: PD69200 persistent configuration
 
