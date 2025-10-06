@@ -125,8 +125,8 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
    * PoE priority can be read from the PoE controller
 
  * Status
-   * Kernel side: first half merged on Jan 14, 2025, second half in progress
-   * User-space side: not started
+   * Kernel side: **completed**, is in Linux 6.17
+   * User-space side: **completed**, merged in the master branch, not yet in a release
 
  * Patch series iterations for the kernel side
    * [Version 1](https://lore.kernel.org/all/20241002-feature_poe_port_prio-v1-0-787054f74ed5@bootlin.com/), Oct 2, 2024
@@ -157,18 +157,58 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
  * Patch series iterations on the `ethtool` side
    * [Version 1: Add support for PSE priority feature](https://lore.kernel.org/all/20250620-b4-feature_poe_pw_budget-v1-0-0bdb7d2b9c8f@bootlin.com/), June 20, 2025
    * [Version 2: Add support for PSE priority feature and PSE event monitoring](https://lore.kernel.org/all/20250813-b4-feature_poe_pw_budget-v2-0-0bef6bfcc708@bootlin.com/), August 13, 2025
+   * [Version 3: Add support for PSE priority feature and PSE event monitoring](https://lore.kernel.org/all/20250820-b4-feature_poe_pw_budget-v3-0-c3d57362c086@bootlin.com/), August 20, 2025, **merged**
+
+ * Kernel commits
+   * [net: pse-pd: Remove unused pse_ethtool_get_pw_limit function declaration](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=514dcf78afe6b99fba5e885be295356856dd424b)
+   * [net: pse-pd: Avoid setting max_uA in regulator constraints](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=675d0e3cacc3ae7c29294a5f6a820187f862ad8b)
+   * [net: pse-pd: Add power limit check](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=6e56a6d47a7fad705a1a1d088237b0858c01a770)
+   * [net: pse-pd: tps23881: Simplify function returns by removing redundant checks](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0b567519d1152de52b29b2da2c47aa0f39a46266)
+   * [net: pse-pd: tps23881: Use helpers to calculate bit offset for a channel](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4c2bab507eb7edc8e497e91b9b7f05d76d7e32bb)
+   * [net: pse-pd: tps23881: Add missing configuration register after disable](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f3cb3c7bea0c08e821d8e9dfd2f96acd1db7c24e)
+   * [net: pse-pd: Use power limit at driver side instead of current limit](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=e0a5e2bba38aa61a900934b45d6e846e0a6d7524)
+   * [net: pse-pd: Split ethtool_get_status into multiple callbacks](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3e9dbfec499807767d03592ebdf19d9c15fd495b)
+   * [net: pse-pd: Remove is_enabled callback from drivers](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4640a1f0d8f2246f34d6e74330d7e7d2cf75605b)
+   * [net: pse-pd: tps23881: Add support for power limit and measurement features](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=7f076ce3f17334964590c2cce49a02c0851c099a)
+   * [net: pse-pd: Fix missing PI of_node description](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=10276f3e1c7e7f5de9f0bba58f8a849cb195253d)
+   * [net: pse-pd: Clean ethtool header of PSE structures](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5385f1e1923ca8131eb143567d509b101a344e06)
+   * [regulator: Add support for power budget](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=42d7c87b4e1251f36eceac987e74623e7cda8577)
+   * [regulator: dt-bindings: Add regulator-power-budget-milliwatt property](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=367a8200a91025289f9664e468fbc2b67c95e70e)
+   * [net: pse-pd: Introduce attached_phydev to pse control](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=fa2f0454174c2f33005f5a6e6f70c7160a15b2a1)
+   * [net: pse-pd: Add support for reporting events](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=fc0e6db30941a66e284b8516b82356f97f31061d)
+   * [net: pse-pd: tps23881: Add support for PSE events and interrupts](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f5e7aecaa4efcd4c85477b6a62f94fea668031db)
+   * [net: pse-pd: Add support for PSE power domains](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=50f8b341d26826aa5fdccb8f497fbff2500934b3)
+   * [net: ethtool: Add support for new power domains index description](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=1176978ed851952652ddea3685e2f71a0e5d61ff)
+   * [net: pse-pd: Add helper to report hardware enable status of the PI](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=c394e757dedd9cf947f9ac470d615d28fd2b07d1)
+   * [net: pse-pd: Add support for budget evaluation strategies](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=ffef61d6d27374542f1bce4452200d9bdd2e1edd)
+   * [net: ethtool: Add PSE port priority support feature](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=eeb0c8f72f49a21984981188404cfd3700edbaff)
+   * [net: pse-pd: pd692x0: Add support for PSE PI priority feature](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=359754013e6a7fc81af6735ebbfedd4a01999f68)
+   * [net: pse-pd: pd692x0: Add support for controller and manager power supplies](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=24a4e3a05dd0eadd0c9585c411880e5dcb6be97f)
+   * [dt-bindings: net: pse-pd: microchip,pd692x0: Add manager regulator supply](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2903001ee3b4be2e98d4da7f96f9edc4115cf2d3)
+   * [net: pse-pd: tps23881: Add support for static port priority feature](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=56cfc97635e9164395c9242f72746454347155ab)
+   * [dt-bindings: net: pse-pd: ti,tps23881: Add interrupt description](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=82566eb4ea518812f9ad51588b9c0af8a144f76c)
+
+ * ethtool commits
+   * [ethtool: pse-pd: Add PSE priority support](https://git.kernel.org/pub/scm/network/ethtool/ethtool.git/commit/?id=9ad8e2929bcfb71f93b8751e544988f7ab7899ac)
+   * [ethtool: pse-pd: Add PSE event monitoring support](https://git.kernel.org/pub/scm/network/ethtool/ethtool.git/commit/?id=9ad8e2929bcfb71f93b8751e544988f7ab7899ac)
 
 #### Milestone 4: PD69200 persistent configuration
 
  * Features
-   * Supporting the functionality of storing a persistent configuration in the PD69200 controller. Indeed it has a command Save
-System Settings, and another Restore Factory Default that respectively allow to save
-the current settings of the controller into a non-volatile memory so that they are
-reapplied automatically after a reset, and allow to erase those custom setting
+
+   * Supporting the functionality of storing a persistent configuration in the PD69200 controller. Indeed it has a command Save System Settings, and another Restore Factory Default that respectively allow to save the current settings of the controller into a non-volatile memory so that they are reapplied automatically after a reset, and allow to erase those custom setting
 
  * Status
-   * Kernel side: in progress as of October 2024
-   * User-space side: not started
+   * Kernel side: **rejected**
+   * User-space side: **N/A**
+
+ * Patch series iterations for the kernel side
+
+   * [Version 1: net: pse-pd: pd692x0: Add permanent configuration management support](https://lore.kernel.org/netdev/20250822-feature_poe_permanent_conf-v1-0-dcd41290254d@bootlin.com/), August 22, 2025
+   * [Version 2: net: pse-pd: pd692x0: Add permanent configuration management support](https://lore.kernel.org/netdev/20250829-feature_poe_permanent_conf-v2-0-8bb6f073ec23@bootlin.com/), August 29, 2025
+   * [Version 3: net: pse-pd: pd692x0: Add permanent configuration management support](https://lore.kernel.org/netdev/20250915-feature_poe_permanent_conf-v3-0-78871151088b@bootlin.com/), September 15, 2025
+   * At this point, networking maintainer Jakub Kicinski [rejected the whole idea](https://lore.kernel.org/netdev/20250917141912.314ea89b@kernel.org/), saying *I vote we leave it out for now*. Since the goal of this feature is mostly to make sure that upon a switch reboot, the power is preserved on ports, we moved on to a different approach with the following iterations.
+   * [Version 1: Preserve PSE PD692x0 configuration across reboots](https://lore.kernel.org/netdev/20250930-feature_pd692x0_reboot_keep_conf-v1-0-620dce7ee8a2@bootlin.com/), September 30, 2025
 
 #### Milestone 5: Integration in DENT
 
@@ -176,6 +216,23 @@ reapplied automatically after a reset, and allow to erase those custom setting
    * Extend poed to support using the kernel-based PoE support
 
  * Status: initial investigation on-going
+
+#### Third party work
+
+In addition to the work funded by DENT and done by Bootlin to bring PoE support in the Linux kernel, other contributors have joined the effort, showing that this upstream work is getting traction:
+
+ * Thomas Wismer has [sent 3 patches](https://lore.kernel.org/netdev/20251004180351.118779-2-thomas@wismer.xyz/) to extend the Texas Instruments tps23881 driver contributed by DENT/Bootlin to also support the TPS23881B variant in addition to the TPS23881. This shows that the driver and PoE support is being used.
+ * Piotr Kubik has [contributed a driver for the Si3474 PSE controller](https://lore.kernel.org/netdev/6af537dc-8a52-4710-8a18-dcfbb911cf23@adtran.com/), which after 7 iterations was merged upstream and will be part of the upcoming Linux 6.18 release
+ * Kyle Swenson has [sent a patch series adding a driver for the LTC4266 PSE controller](https://lore.kernel.org/netdev/20250603230422.2553046-1-kyle.swenson@est.tech/), which after 2 iterations hasn't been merged, as the contributor didn't follow-up with new iterations.
+
+#### Misc PoE fixes
+
+ * [net: pse-pd: Fix ethnl_pse_send_ntf() stub parameter type](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=99aa0bbb082e7c0660751832acca897493c3082c)
+ * [ethtool: pse-pd: Add missing linux/export.h include](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=96c16c59b705d02c29f6bef54858b5da78c3fb13)
+ * [dt-bindings: pse: tps23881: Clarify channels property description](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=42fa8f17e453ca142d3ed1b2a7b264bf52e8599e)
+ * [net: pse-pd: tps23881: Clarify setup_pi_matrix callback documentation](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=dad51ea09040f9ac2ea2a0f694e5e3ed5cf167b9)
+ * [net: pse-pd: pd692x0: Fix power budget leak in manager setup error path](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=1c67f9c54cdc70627e3f6472b89cd3d895df974c)
+ * [net: pse-pd: pd692x0: Skip power budget configuration when undefined](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=7ef353879f714602b43f98662069f4fb86536761)
 
 ## Linux kernel ONIE nvmem driver (completed)
 
