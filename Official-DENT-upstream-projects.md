@@ -199,7 +199,7 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
    * Supporting the functionality of storing a persistent configuration in the PD69200 controller. Indeed it has a command Save System Settings, and another Restore Factory Default that respectively allow to save the current settings of the controller into a non-volatile memory so that they are reapplied automatically after a reset, and allow to erase those custom setting
 
  * Status
-   * Kernel side: **rejected**
+   * Kernel side: **completed** but with a different approach than persisting the configuration, as it was rejected upstream
    * User-space side: **N/A**
 
  * Patch series iterations for the kernel side
@@ -209,13 +209,14 @@ To address the industry challenge of supporting PoE in Linux, the DENT Upstream 
    * [Version 3: net: pse-pd: pd692x0: Add permanent configuration management support](https://lore.kernel.org/netdev/20250915-feature_poe_permanent_conf-v3-0-78871151088b@bootlin.com/), September 15, 2025
    * At this point, networking maintainer Jakub Kicinski [rejected the whole idea](https://lore.kernel.org/netdev/20250917141912.314ea89b@kernel.org/), saying *I vote we leave it out for now*. Since the goal of this feature is mostly to make sure that upon a switch reboot, the power is preserved on ports, we moved on to a different approach with the following iterations.
    * [Version 1: Preserve PSE PD692x0 configuration across reboots](https://lore.kernel.org/netdev/20250930-feature_pd692x0_reboot_keep_conf-v1-0-620dce7ee8a2@bootlin.com/), September 30, 2025
+   * [Version 2: Preserve PSE PD692x0 configuration across reboots](https://lore.kernel.org/netdev/20251013-feature_pd692x0_reboot_keep_conf-v2-0-68ab082a93dd@bootlin.com/), October 13, 2025, **merged**
 
 #### Milestone 5: Integration in DENT
 
  * Features
    * Extend poed to support using the kernel-based PoE support
 
- * Status: initial investigation on-going
+ * Status: need input from DENT on the approach
 
 #### Third party work
 
